@@ -1,0 +1,37 @@
+identifiers:
+  - Alert Name
+  - Root Object Class
+  - Root Object Name
+
+filters:
+  Root Object Class:
+    in:
+      - Cell
+
+interval_frequency: 30s
+minimum_support: 0.005
+
+preprocessing:
+  lookback_days: 10
+  minimum_duration_seconds: 5
+  maximum_duration_minutes: 30
+  minimum_identifier_occurrences: 2
+
+community_detection:
+  resolution_min: 0.1
+  resolution_max: 2.0
+  resolution_step: 0.1
+  modularity_threshold: 0.3
+  random_seed: 42
+
+spectral_clustering:
+  maximum_components: 8
+  maximum_clusters: 15
+  random_seed: 42
+
+output_columns:
+  - Alert Name
+  - Root Object Class
+  - Root Object Name
+  - Amo Class
+  - Amo Name

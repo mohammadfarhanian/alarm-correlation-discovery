@@ -1,0 +1,8 @@
+ALERT_ID = "Alert"
+CREATED_AT = "Created"
+UPDATED_AT = "Updated"
+CLEARED_AT = "Clear Time"
+ENCODED_ID = "encoded_id"
+DURATION_SECONDS = "duration_seconds"
+
+REQUIRED_TIME_COLUMNS = [ALERT_ID, CREATED_AT, UPDATED_AT, CLEARED_AT]

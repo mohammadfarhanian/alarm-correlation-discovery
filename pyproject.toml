@@ -1,0 +1,36 @@
+[build-system]
+requires = ["setuptools>=69", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "alarm-correlation-discovery"
+version = "0.1.0"
+description = "Offline discovery of recurring alarm groups using temporal graphs and community detection"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+    "networkx>=3.2,<4",
+    "numpy>=1.26,<3",
+    "openpyxl>=3.1,<4",
+    "pandas>=2.2,<3",
+    "PyYAML>=6,<7",
+    "scikit-learn>=1.4,<2",
+    "tqdm>=4.66,<5",
+    "XlsxWriter>=3.2,<4",
+]
+
+[project.optional-dependencies]
+dev = ["ruff>=0.9,<1"]
+
+[project.scripts]
+corr-discovery = "corr_discovery.__main__:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.ruff]
+line-length = 88
+target-version = "py310"
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "UP", "B"]
