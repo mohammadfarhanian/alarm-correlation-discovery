@@ -1,0 +1,15 @@
+{
+  "original/evaluation.json": "f091c1145c660e1d60db9f7edbf952dd89774d4e393b714eb8d2330486e52eab",
+  "original/environment.json": "8e6701cf5a83bd7ba43043107a50ac9f468149f7709e03b5ed06c63e05942c98",
+  "original/graph.svg": "e800c255bd7beca17f5792888b83b5c00c8b2bab0c9aaaa1f58930dec8c249ca",
+  "clean/evaluation.json": "fc0dfe42ba209cf2b841f871a9440aeed948c0e83d9d4ab493fdbe1f8abf461d",
+  "clean/environment.json": "8e6701cf5a83bd7ba43043107a50ac9f468149f7709e03b5ed06c63e05942c98",
+  "clean/graph.svg": "40c877d4b6e05140258ea32a0856adc205e0ef9f43be8fe90b40ddb81fa91952",
+  "challenge/evaluation.json": "fd5b316747703c38d4d4e7173f24690893376f97db8382ac730e0151e502a800",
+  "challenge/environment.json": "8e6701cf5a83bd7ba43043107a50ac9f468149f7709e03b5ed06c63e05942c98",
+  "challenge/graph.svg": "867b8caebc68b33212f8cb9d48dfd0430657aef42904d4eed751493002b5a3c7",
+  "benchmark/benchmark.json": "45e9be48980fbe18586501785781a1353abb206d970b56b325b686e7b7c9996d",
+  "benchmark/benchmark.csv": "1ad28beb700344e4e5a3ea8e8d94b622bb3d6eebaf848416373177426572738d",
+  "benchmark/environment.json": "8e6701cf5a83bd7ba43043107a50ac9f468149f7709e03b5ed06c63e05942c98",
+  "benchmark/runtime.svg": "df8902e0c8b48cda49429ad11df488ca945fe49057ce3678a2a0fb8ddadfa02b"
+}

@@ -1,0 +1,159 @@
+{
+  "assigned_identifiers": 6,
+  "config_sha256": "49d3b27b7e5af6ecd089dafd9eaedfc0bea758acbe7e364523ad5e6e5cba796f",
+  "connected_components": 2,
+  "discovered_groups": 2,
+  "edges": [
+    {
+      "endpoints": [
+        [
+          "BACKHAUL_LINK_DOWN",
+          "Cell",
+          "CELL-NORTH-01"
+        ],
+        [
+          "POWER_SUPPLY_LOSS",
+          "Cell",
+          "CELL-NORTH-01"
+        ]
+      ],
+      "weight": 192.0
+    },
+    {
+      "endpoints": [
+        [
+          "BACKHAUL_LINK_DOWN",
+          "Cell",
+          "CELL-NORTH-01"
+        ],
+        [
+          "SITE_UNREACHABLE",
+          "Cell",
+          "CELL-NORTH-01"
+        ]
+      ],
+      "weight": 264.0
+    },
+    {
+      "endpoints": [
+        [
+          "CABINET_TEMPERATURE_HIGH",
+          "Cell",
+          "CELL-SOUTH-02"
+        ],
+        [
+          "COOLING_FAN_FAILURE",
+          "Cell",
+          "CELL-SOUTH-02"
+        ]
+      ],
+      "weight": 192.0
+    },
+    {
+      "endpoints": [
+        [
+          "CABINET_TEMPERATURE_HIGH",
+          "Cell",
+          "CELL-SOUTH-02"
+        ],
+        [
+          "RECTIFIER_WARNING",
+          "Cell",
+          "CELL-SOUTH-02"
+        ]
+      ],
+      "weight": 192.0
+    },
+    {
+      "endpoints": [
+        [
+          "COOLING_FAN_FAILURE",
+          "Cell",
+          "CELL-SOUTH-02"
+        ],
+        [
+          "RECTIFIER_WARNING",
+          "Cell",
+          "CELL-SOUTH-02"
+        ]
+      ],
+      "weight": 264.0
+    },
+    {
+      "endpoints": [
+        [
+          "POWER_SUPPLY_LOSS",
+          "Cell",
+          "CELL-NORTH-01"
+        ],
+        [
+          "SITE_UNREACHABLE",
+          "Cell",
+          "CELL-NORTH-01"
+        ]
+      ],
+      "weight": 192.0
+    }
+  ],
+  "empty_interval_count": 9421,
+  "filtered_rows": 72,
+  "graph_density": 0.4,
+  "graph_edges": 6,
+  "graph_nodes": 6,
+  "group_sizes": [
+    3,
+    3
+  ],
+  "groups": [
+    [
+      [
+        "BACKHAUL_LINK_DOWN",
+        "Cell",
+        "CELL-NORTH-01"
+      ],
+      [
+        "POWER_SUPPLY_LOSS",
+        "Cell",
+        "CELL-NORTH-01"
+      ],
+      [
+        "SITE_UNREACHABLE",
+        "Cell",
+        "CELL-NORTH-01"
+      ]
+    ],
+    [
+      [
+        "CABINET_TEMPERATURE_HIGH",
+        "Cell",
+        "CELL-SOUTH-02"
+      ],
+      [
+        "COOLING_FAN_FAILURE",
+        "Cell",
+        "CELL-SOUTH-02"
+      ],
+      [
+        "RECTIFIER_WARNING",
+        "Cell",
+        "CELL-SOUTH-02"
+      ]
+    ]
+  ],
+  "input_sha256": "ee020860872edf73cba6a775d62791d95aaf1dac2f278ef4765d8b05a9f6816d",
+  "interval_count": 9733,
+  "observation_span_seconds": 291984.0,
+  "prepared_rows": 72,
+  "quality": null,
+  "raw_rows": 72,
+  "report_count": 2,
+  "runtime_seconds": {
+    "discover": 2.008076529997197,
+    "prepare": 0.01869319100296707,
+    "reports": 0.02889266500278609,
+    "total": 2.0556623860029504
+  },
+  "unassigned_identifiers": 0,
+  "unassigned_members": [],
+  "unique_identifiers": 6
+}

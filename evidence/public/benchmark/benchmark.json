@@ -1,0 +1,144 @@
+{
+  "config_sha256": "49d3b27b7e5af6ecd089dafd9eaedfc0bea758acbe7e364523ad5e6e5cba796f",
+  "scenario_base": {
+    "seed": 42,
+    "spacing_seconds": 180
+  },
+  "workloads": [
+    {
+      "assigned_identifiers": 6,
+      "connected_components": 2,
+      "discovered_groups": 2,
+      "empty_interval_count": 11,
+      "filtered_rows": 96,
+      "graph_density": 0.4,
+      "graph_edges": 6,
+      "graph_nodes": 6,
+      "group_sizes": [
+        3,
+        3
+      ],
+      "input_sha256": "5b24c9682f4bccf82e23e552ffd95151d902ad8a38e4fabeacd9726400aeac4c",
+      "interval_count": 192,
+      "median_discovery_seconds": 0.1548792930007039,
+      "median_total_seconds": 0.18533943900183658,
+      "observation_span_seconds": 5749.0,
+      "prepared_rows": 96,
+      "raw_rows": 96,
+      "repeats": 3,
+      "report_count": 2,
+      "runs_seconds": [
+        {
+          "discover": 0.16043683099996997,
+          "prepare": 0.02513651100161951,
+          "reports": 0.051260547999845585,
+          "total": 0.23683389000143507
+        },
+        {
+          "discover": 0.1548792930007039,
+          "prepare": 0.017203680999955395,
+          "reports": 0.013256465001177276,
+          "total": 0.18533943900183658
+        },
+        {
+          "discover": 0.15220746700288146,
+          "prepare": 0.01694293199761887,
+          "reports": 0.012889363999420311,
+          "total": 0.18203976299992064
+        }
+      ],
+      "unassigned_identifiers": 0,
+      "unique_identifiers": 6
+    },
+    {
+      "assigned_identifiers": 6,
+      "connected_components": 2,
+      "discovered_groups": 2,
+      "empty_interval_count": 83,
+      "filtered_rows": 996,
+      "graph_density": 0.4,
+      "graph_edges": 6,
+      "graph_nodes": 6,
+      "group_sizes": [
+        3,
+        3
+      ],
+      "input_sha256": "ad8a1c48ab4200bf880a751ef1024deda00dfa0c9a88e0f04983477a1e5c5bb5",
+      "interval_count": 1992,
+      "median_discovery_seconds": 1.5429767620007624,
+      "median_total_seconds": 1.6317706529989664,
+      "observation_span_seconds": 59758.0,
+      "prepared_rows": 996,
+      "raw_rows": 996,
+      "repeats": 3,
+      "report_count": 2,
+      "runs_seconds": [
+        {
+          "discover": 1.5429767620007624,
+          "prepare": 0.07732285699967179,
+          "reports": 0.01147103399853222,
+          "total": 1.6317706529989664
+        },
+        {
+          "discover": 1.4771787549980218,
+          "prepare": 0.06703596299848869,
+          "reports": 0.013152616000297712,
+          "total": 1.5573673339968082
+        },
+        {
+          "discover": 1.5450617389979016,
+          "prepare": 0.07556138300060411,
+          "reports": 0.012954421003087191,
+          "total": 1.6335775430015929
+        }
+      ],
+      "unassigned_identifiers": 0,
+      "unique_identifiers": 6
+    },
+    {
+      "assigned_identifiers": 6,
+      "connected_components": 2,
+      "discovered_groups": 2,
+      "empty_interval_count": 822,
+      "filtered_rows": 9996,
+      "graph_density": 0.4,
+      "graph_edges": 6,
+      "graph_nodes": 6,
+      "group_sizes": [
+        3,
+        3
+      ],
+      "input_sha256": "aaf8242b5221b0e76aedec513ae75d310f49d7957a45652d6ced680231abfdc3",
+      "interval_count": 19992,
+      "median_discovery_seconds": 15.331814748002216,
+      "median_total_seconds": 15.984775091001211,
+      "observation_span_seconds": 599757.0,
+      "prepared_rows": 9996,
+      "raw_rows": 9996,
+      "repeats": 3,
+      "report_count": 2,
+      "runs_seconds": [
+        {
+          "discover": 15.331814748002216,
+          "prepare": 0.6398904179986857,
+          "reports": 0.013069925000309013,
+          "total": 15.984775091001211
+        },
+        {
+          "discover": 15.011115892000817,
+          "prepare": 0.5857222349986841,
+          "reports": 0.013845311001205118,
+          "total": 15.610683438000706
+        },
+        {
+          "discover": 16.760969024999213,
+          "prepare": 0.6055162720003864,
+          "reports": 0.015541601002041716,
+          "total": 17.38202689800164
+        }
+      ],
+      "unassigned_identifiers": 0,
+      "unique_identifiers": 6
+    }
+  ]
+}

@@ -4,15 +4,38 @@ on:
   push:
   pull_request:
 
+permissions:
+  contents: read
+
 jobs:
   check:
     runs-on: ubuntu-latest
+    timeout-minutes: 15
     steps:
       - uses: actions/checkout@v4
-      - uses: actions/setup-python@v5
         with:
-          python-version: "3.11"
-      - run: pip install -e ".[dev]"
-      - run: ruff check .
-      - run: ruff format --check .
-      - run: python -m corr_discovery --no-progress --output-path /tmp/corr-output --logs-path /tmp/corr-logs
+          fetch-depth: 0
+      - uses: astral-sh/setup-uv@v6
+      - name: Install locked dependencies
+        run: |
+          uv --version
+          uv sync --locked --python 3.11 --extra dev
+      - name: Verify original algorithm and inputs
+        run: |
+          git diff --exit-code b2196b49cc1fdccadbac37c1fc2fddf37f8a457f -- \
+            src/corr_discovery/graph.py src/corr_discovery/preprocessing.py \
+            src/corr_discovery/community.py src/corr_discovery/clustering.py \
+            src/corr_discovery/pipeline.py src/corr_discovery/data.py \
+            src/corr_discovery/schema.py configs/ data/
+      - name: Verify lock and environment
+        run: |
+          uv lock --check
+          uv run --locked --extra dev python scripts/verify_ci.py --environment-only
+      - name: Lint
+        run: uv run --locked --extra dev ruff check .
+      - name: Formatting
+        run: uv run --locked --extra dev ruff format --check .
+      - name: Test suite
+        run: uv run --locked --extra dev python -m pytest -ra
+      - name: CLI and workbook verification
+        run: uv run --locked --extra dev python scripts/verify_ci.py

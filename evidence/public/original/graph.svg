@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="658" viewBox="0 0 900 658">
+<rect width="900" height="658" fill="white"/>
+<g font-family="sans-serif" fill="#172033">
+<text x="24" y="32" font-size="21" font-weight="bold">Temporal association graph</text>
+<text x="24" y="55" font-size="13">Edge width: accumulated temporal weight. Node color: final discovered group.</text>
+<line x1="329.12" y1="421.38" x2="261.29" y2="428.65" stroke="#94a3b8" stroke-opacity="0.65" stroke-width="3.80"><title>Weight 192</title></line>
+<line x1="329.12" y1="421.38" x2="315.29" y2="451.36" stroke="#94a3b8" stroke-opacity="0.65" stroke-width="5.00"><title>Weight 264</title></line>
+<line x1="600.19" y1="85.00" x2="565.60" y2="116.24" stroke="#94a3b8" stroke-opacity="0.65" stroke-width="3.80"><title>Weight 192</title></line>
+<line x1="600.19" y1="85.00" x2="628.50" y2="117.37" stroke="#94a3b8" stroke-opacity="0.65" stroke-width="3.80"><title>Weight 192</title></line>
+<line x1="565.60" y1="116.24" x2="628.50" y2="117.37" stroke="#94a3b8" stroke-opacity="0.65" stroke-width="5.00"><title>Weight 264</title></line>
+<line x1="261.29" y1="428.65" x2="315.29" y2="451.36" stroke="#94a3b8" stroke-opacity="0.65" stroke-width="3.80"><title>Weight 192</title></line>
+<circle cx="329.12" cy="421.38" r="15" fill="#2563eb"><title>BACKHAUL_LINK_DOWN / Cell / CELL-NORTH-01</title></circle>
+<text x="329.12" y="425.38" text-anchor="middle" fill="white" font-size="11">1</text>
+<text x="24" y="523" font-size="12" fill="#2563eb">1. BACKHAUL_LINK_DOWN / Cell / CELL-NORTH-01 — group 1</text>
+<circle cx="600.19" cy="85.00" r="15" fill="#0f766e"><title>CABINET_TEMPERATURE_HIGH / Cell / CELL-SOUTH-02</title></circle>
+<text x="600.19" y="89.00" text-anchor="middle" fill="white" font-size="11">2</text>
+<text x="24" y="546" font-size="12" fill="#0f766e">2. CABINET_TEMPERATURE_HIGH / Cell / CELL-SOUTH-02 — group 2</text>
+<circle cx="565.60" cy="116.24" r="15" fill="#0f766e"><title>COOLING_FAN_FAILURE / Cell / CELL-SOUTH-02</title></circle>
+<text x="565.60" y="120.24" text-anchor="middle" fill="white" font-size="11">3</text>
+<text x="24" y="569" font-size="12" fill="#0f766e">3. COOLING_FAN_FAILURE / Cell / CELL-SOUTH-02 — group 2</text>
+<circle cx="261.29" cy="428.65" r="15" fill="#2563eb"><title>POWER_SUPPLY_LOSS / Cell / CELL-NORTH-01</title></circle>
+<text x="261.29" y="432.65" text-anchor="middle" fill="white" font-size="11">4</text>
+<text x="24" y="592" font-size="12" fill="#2563eb">4. POWER_SUPPLY_LOSS / Cell / CELL-NORTH-01 — group 1</text>
+<circle cx="628.50" cy="117.37" r="15" fill="#0f766e"><title>RECTIFIER_WARNING / Cell / CELL-SOUTH-02</title></circle>
+<text x="628.50" y="121.37" text-anchor="middle" fill="white" font-size="11">5</text>
+<text x="24" y="615" font-size="12" fill="#0f766e">5. RECTIFIER_WARNING / Cell / CELL-SOUTH-02 — group 2</text>
+<circle cx="315.29" cy="451.36" r="15" fill="#2563eb"><title>SITE_UNREACHABLE / Cell / CELL-NORTH-01</title></circle>
+<text x="315.29" y="455.36" text-anchor="middle" fill="white" font-size="11">6</text>
+<text x="24" y="638" font-size="12" fill="#2563eb">6. SITE_UNREACHABLE / Cell / CELL-NORTH-01 — group 1</text>
+</g></svg>

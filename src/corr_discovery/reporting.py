@@ -40,6 +40,13 @@ def build_alarm_report(
     return alarm_summary, event_summary, flatten_config(config)
 
 
+def _write_literal_text(worksheet, row, column, value, cell_format=None):
+    # XlsxWriter may interpret array-formula syntax even with formulas disabled.
+    if value:
+        return worksheet.write_string(row, column, value, cell_format)
+    return None  # Preserve normal blank-cell behavior.
+
+
 def save_reports(
     data: pd.DataFrame,
     clusters: list[set[int]],
@@ -55,7 +62,20 @@ def save_reports(
             data, cluster, config
         )
         file_path = output_path / f"alarm_group_{number:03d}.xlsx"
-        with pd.ExcelWriter(file_path, engine="xlsxwriter") as writer:
+        # Alarm fields and config values are data, not formulas or links.
+        with pd.ExcelWriter(
+            file_path,
+            engine="xlsxwriter",
+            engine_kwargs={
+                "options": {
+                    "strings_to_formulas": False,
+                    "strings_to_urls": False,
+                }
+            },
+        ) as writer:
+            for sheet_name in ("alarms", "events", "config"):
+                worksheet = writer.book.add_worksheet(sheet_name)
+                worksheet.add_write_handler(str, _write_literal_text)
             alarm_summary.to_excel(writer, sheet_name="alarms", index=False)
             event_summary.to_excel(writer, sheet_name="events", index=False)
             config_summary.to_excel(writer, sheet_name="config", index=False)
