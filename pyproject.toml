@@ -20,7 +20,10 @@ dependencies = [
 ]
 
 [project.optional-dependencies]
-dev = ["ruff>=0.9,<1"]
+dev = [
+    "pytest>=8,<10",
+    "ruff>=0.9,<1",
+]
 
 [project.scripts]
 corr-discovery = "corr_discovery.__main__:main"

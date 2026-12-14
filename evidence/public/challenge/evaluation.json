@@ -1,0 +1,1444 @@
+{
+  "assigned_identifiers": 16,
+  "config_sha256": "49d3b27b7e5af6ecd089dafd9eaedfc0bea758acbe7e364523ad5e6e5cba796f",
+  "connected_components": 1,
+  "discovered_groups": 3,
+  "edges": [
+    {
+      "endpoints": [
+        [
+          "SYN-G001-TYPE-001",
+          "Cell",
+          "SYN-CELL-001"
+        ],
+        [
+          "SYN-G001-TYPE-002",
+          "Cell",
+          "SYN-CELL-001"
+        ]
+      ],
+      "weight": 86.66666666666669
+    },
+    {
+      "endpoints": [
+        [
+          "SYN-G001-TYPE-001",
+          "Cell",
+          "SYN-CELL-001"
+        ],
+        [
+          "SYN-G001-TYPE-003",
+          "Cell",
+          "SYN-CELL-001"
+        ]
+      ],
+      "weight": 68.73333333333333
+    },
+    {
+      "endpoints": [
+        [
+          "SYN-G001-TYPE-001",
+          "Cell",
+          "SYN-CELL-001"
+        ],
+        [
+          "SYN-G001-TYPE-004",
+          "Cell",
+          "SYN-CELL-001"
+        ]
+      ],
+      "weight": 77.26666666666668
+    },
+    {
+      "endpoints": [
+        [
+          "SYN-G001-TYPE-001",
+          "Cell",
+          "SYN-CELL-001"
+        ],
+        [
+          "SYN-G002-TYPE-001",
+          "Cell",
+          "SYN-CELL-002"
+        ]
+      ],
+      "weight": 116.0
+    },
+    {
+      "endpoints": [
+        [
+          "SYN-G001-TYPE-001",
+          "Cell",
+          "SYN-CELL-001"
+        ],
+        [
+          "SYN-G002-TYPE-002",
+          "Cell",
+          "SYN-CELL-002"
+        ]
+      ],
+      "weight": 84.60000000000001
+    },
+    {
+      "endpoints": [
+        [
+          "SYN-G001-TYPE-001",
+          "Cell",
+          "SYN-CELL-001"
+        ],
+        [
+          "SYN-G002-TYPE-003",
+          "Cell",
+          "SYN-CELL-002"
+        ]
+      ],
+      "weight": 97.53333333333333
+    },
+    {
+      "endpoints": [
+        [
+          "SYN-G001-TYPE-001",
+          "Cell",
+          "SYN-CELL-001"
+        ],
+        [
+          "SYN-G002-TYPE-004",
+          "Cell",
+          "SYN-CELL-002"
+        ]
+      ],
+      "weight": 89.73333333333335
+    },
+    {
+      "endpoints": [
+        [
+          "SYN-G001-TYPE-001",
+          "Cell",
+          "SYN-CELL-001"
+        ],
+        [
+          "SYN-G003-TYPE-001",
+          "Cell",
+          "SYN-CELL-001"
+        ]
+      ],
+      "weight": 94.0
+    },
+    {
+      "endpoints": [
+        [
+          "SYN-G001-TYPE-001",
+          "Cell",
+          "SYN-CELL-001"
+        ],
+        [
+          "SYN-G003-TYPE-002",
+          "Cell",
+          "SYN-CELL-001"
+        ]
+      ],
+      "weight": 77.46666666666667
+    },
+    {
+      "endpoints": [
+        [
+          "SYN-G001-TYPE-001",
+          "Cell",
+          "SYN-CELL-001"
+        ],
+        [
+          "SYN-G003-TYPE-003",
+          "Cell",
+          "SYN-CELL-001"
+        ]
+      ],
+      "weight": 91.66666666666666
+    },
+    {
+      "endpoints": [
+        [
+          "SYN-G001-TYPE-001",
+          "Cell",
+          "SYN-CELL-001"
+        ],
+        [
+          "SYN-G003-TYPE-004",
+          "Cell",
+          "SYN-CELL-001"
+        ]
+      ],
+      "weight": 81.46666666666664
+    },
+    {
+      "endpoints": [
+        [
+          "SYN-G001-TYPE-001",
+          "Cell",
+          "SYN-CELL-001"
+        ],
+        [
+          "SYN-NOISE-001",
+          "Cell",
+          "SYN-CELL-001"
+        ]
+      ],
+      "weight": 4.6
+    },
+    {
+      "endpoints": [
+        [
+          "SYN-G001-TYPE-001",
+          "Cell",
+          "SYN-CELL-001"
+        ],
+        [
+          "SYN-NOISE-003",
+          "Cell",
+          "SYN-CELL-001"
+        ]
+      ],
+      "weight": 1.333333333333334
+    },
+    {
+      "endpoints": [
+        [
+          "SYN-G001-TYPE-001",
+          "Cell",
+          "SYN-CELL-001"
+        ],
+        [
+          "SYN-NOISE-003",
+          "Cell",
+          "SYN-CELL-002"
+        ]
+      ],
+      "weight": 0.666666666666667
+    },
+    {
+      "endpoints": [
+        [
+          "SYN-G001-TYPE-002",
+          "Cell",
+          "SYN-CELL-001"
+        ],
+        [
+          "SYN-G001-TYPE-003",
+          "Cell",
+          "SYN-CELL-001"
+        ]
+      ],
+      "weight": 96.0
+    },
+    {
+      "endpoints": [
+        [
+          "SYN-G001-TYPE-002",
+          "Cell",
+          "SYN-CELL-001"
+        ],
+        [
+          "SYN-G001-TYPE-004",
+          "Cell",
+          "SYN-CELL-001"
+        ]
+      ],
+      "weight": 120.0
+    },
+    {
+      "endpoints": [
+        [
+          "SYN-G001-TYPE-002",
+          "Cell",
+          "SYN-CELL-001"
+        ],
+        [
+          "SYN-G002-TYPE-001",
+          "Cell",
+          "SYN-CELL-002"
+        ]
+      ],
+      "weight": 94.86666666666665
+    },
+    {
+      "endpoints": [
+        [
+          "SYN-G001-TYPE-002",
+          "Cell",
+          "SYN-CELL-001"
+        ],
+        [
+          "SYN-G002-TYPE-002",
+          "Cell",
+          "SYN-CELL-002"
+        ]
+      ],
+      "weight": 109.80000000000001
+    },
+    {
+      "endpoints": [
+        [
+          "SYN-G001-TYPE-002",
+          "Cell",
+          "SYN-CELL-001"
+        ],
+        [
+          "SYN-G002-TYPE-003",
+          "Cell",
+          "SYN-CELL-002"
+        ]
+      ],
+      "weight": 123.66666666666666
+    },
+    {
+      "endpoints": [
+        [
+          "SYN-G001-TYPE-002",
+          "Cell",
+          "SYN-CELL-001"
+        ],
+        [
+          "SYN-G002-TYPE-004",
+          "Cell",
+          "SYN-CELL-002"
+        ]
+      ],
+      "weight": 134.0
+    },
+    {
+      "endpoints": [
+        [
+          "SYN-G001-TYPE-002",
+          "Cell",
+          "SYN-CELL-001"
+        ],
+        [
+          "SYN-G003-TYPE-001",
+          "Cell",
+          "SYN-CELL-001"
+        ]
+      ],
+      "weight": 89.33333333333333
+    },
+    {
+      "endpoints": [
+        [
+          "SYN-G001-TYPE-002",
+          "Cell",
+          "SYN-CELL-001"
+        ],
+        [
+          "SYN-G003-TYPE-002",
+          "Cell",
+          "SYN-CELL-001"
+        ]
+      ],
+      "weight": 102.0
+    },
+    {
+      "endpoints": [
+        [
+          "SYN-G001-TYPE-002",
+          "Cell",
+          "SYN-CELL-001"
+        ],
+        [
+          "SYN-G003-TYPE-003",
+          "Cell",
+          "SYN-CELL-001"
+        ]
+      ],
+      "weight": 109.2
+    },
+    {
+      "endpoints": [
+        [
+          "SYN-G001-TYPE-002",
+          "Cell",
+          "SYN-CELL-001"
+        ],
+        [
+          "SYN-G003-TYPE-004",
+          "Cell",
+          "SYN-CELL-001"
+        ]
+      ],
+      "weight": 110.0
+    },
+    {
+      "endpoints": [
+        [
+          "SYN-G001-TYPE-002",
+          "Cell",
+          "SYN-CELL-001"
+        ],
+        [
+          "SYN-NOISE-001",
+          "Cell",
+          "SYN-CELL-001"
+        ]
+      ],
+      "weight": 8.0
+    },
+    {
+      "endpoints": [
+        [
+          "SYN-G001-TYPE-002",
+          "Cell",
+          "SYN-CELL-001"
+        ],
+        [
+          "SYN-NOISE-002",
+          "Cell",
+          "SYN-CELL-002"
+        ]
+      ],
+      "weight": 2.4000000000000004
+    },
+    {
+      "endpoints": [
+        [
+          "SYN-G001-TYPE-002",
+          "Cell",
+          "SYN-CELL-001"
+        ],
+        [
+          "SYN-NOISE-003",
+          "Cell",
+          "SYN-CELL-001"
+        ]
+      ],
+      "weight": 8.0
+    },
+    {
+      "endpoints": [
+        [
+          "SYN-G001-TYPE-003",
+          "Cell",
+          "SYN-CELL-001"
+        ],
+        [
+          "SYN-G001-TYPE-004",
+          "Cell",
+          "SYN-CELL-001"
+        ]
+      ],
+      "weight": 91.73333333333332
+    },
+    {
+      "endpoints": [
+        [
+          "SYN-G001-TYPE-003",
+          "Cell",
+          "SYN-CELL-001"
+        ],
+        [
+          "SYN-G002-TYPE-001",
+          "Cell",
+          "SYN-CELL-002"
+        ]
+      ],
+      "weight": 120.46666666666665
+    },
+    {
+      "endpoints": [
+        [
+          "SYN-G001-TYPE-003",
+          "Cell",
+          "SYN-CELL-001"
+        ],
+        [
+          "SYN-G002-TYPE-002",
+          "Cell",
+          "SYN-CELL-002"
+        ]
+      ],
+      "weight": 112.13333333333335
+    },
+    {
+      "endpoints": [
+        [
+          "SYN-G001-TYPE-003",
+          "Cell",
+          "SYN-CELL-001"
+        ],
+        [
+          "SYN-G002-TYPE-003",
+          "Cell",
+          "SYN-CELL-002"
+        ]
+      ],
+      "weight": 105.53333333333333
+    },
+    {
+      "endpoints": [
+        [
+          "SYN-G001-TYPE-003",
+          "Cell",
+          "SYN-CELL-001"
+        ],
+        [
+          "SYN-G002-TYPE-004",
+          "Cell",
+          "SYN-CELL-002"
+        ]
+      ],
+      "weight": 94.80000000000001
+    },
+    {
+      "endpoints": [
+        [
+          "SYN-G001-TYPE-003",
+          "Cell",
+          "SYN-CELL-001"
+        ],
+        [
+          "SYN-G003-TYPE-001",
+          "Cell",
+          "SYN-CELL-001"
+        ]
+      ],
+      "weight": 68.46666666666667
+    },
+    {
+      "endpoints": [
+        [
+          "SYN-G001-TYPE-003",
+          "Cell",
+          "SYN-CELL-001"
+        ],
+        [
+          "SYN-G003-TYPE-002",
+          "Cell",
+          "SYN-CELL-001"
+        ]
+      ],
+      "weight": 85.79999999999998
+    },
+    {
+      "endpoints": [
+        [
+          "SYN-G001-TYPE-003",
+          "Cell",
+          "SYN-CELL-001"
+        ],
+        [
+          "SYN-G003-TYPE-003",
+          "Cell",
+          "SYN-CELL-001"
+        ]
+      ],
+      "weight": 94.0
+    },
+    {
+      "endpoints": [
+        [
+          "SYN-G001-TYPE-003",
+          "Cell",
+          "SYN-CELL-001"
+        ],
+        [
+          "SYN-G003-TYPE-004",
+          "Cell",
+          "SYN-CELL-001"
+        ]
+      ],
+      "weight": 104.0
+    },
+    {
+      "endpoints": [
+        [
+          "SYN-G001-TYPE-003",
+          "Cell",
+          "SYN-CELL-001"
+        ],
+        [
+          "SYN-NOISE-003",
+          "Cell",
+          "SYN-CELL-001"
+        ]
+      ],
+      "weight": 6.133333333333333
+    },
+    {
+      "endpoints": [
+        [
+          "SYN-G001-TYPE-004",
+          "Cell",
+          "SYN-CELL-001"
+        ],
+        [
+          "SYN-G002-TYPE-001",
+          "Cell",
+          "SYN-CELL-002"
+        ]
+      ],
+      "weight": 93.00000000000001
+    },
+    {
+      "endpoints": [
+        [
+          "SYN-G001-TYPE-004",
+          "Cell",
+          "SYN-CELL-001"
+        ],
+        [
+          "SYN-G002-TYPE-002",
+          "Cell",
+          "SYN-CELL-002"
+        ]
+      ],
+      "weight": 101.53333333333333
+    },
+    {
+      "endpoints": [
+        [
+          "SYN-G001-TYPE-004",
+          "Cell",
+          "SYN-CELL-001"
+        ],
+        [
+          "SYN-G002-TYPE-003",
+          "Cell",
+          "SYN-CELL-002"
+        ]
+      ],
+      "weight": 103.66666666666669
+    },
+    {
+      "endpoints": [
+        [
+          "SYN-G001-TYPE-004",
+          "Cell",
+          "SYN-CELL-001"
+        ],
+        [
+          "SYN-G002-TYPE-004",
+          "Cell",
+          "SYN-CELL-002"
+        ]
+      ],
+      "weight": 117.66666666666669
+    },
+    {
+      "endpoints": [
+        [
+          "SYN-G001-TYPE-004",
+          "Cell",
+          "SYN-CELL-001"
+        ],
+        [
+          "SYN-G003-TYPE-001",
+          "Cell",
+          "SYN-CELL-001"
+        ]
+      ],
+      "weight": 75.66666666666667
+    },
+    {
+      "endpoints": [
+        [
+          "SYN-G001-TYPE-004",
+          "Cell",
+          "SYN-CELL-001"
+        ],
+        [
+          "SYN-G003-TYPE-002",
+          "Cell",
+          "SYN-CELL-001"
+        ]
+      ],
+      "weight": 96.19999999999999
+    },
+    {
+      "endpoints": [
+        [
+          "SYN-G001-TYPE-004",
+          "Cell",
+          "SYN-CELL-001"
+        ],
+        [
+          "SYN-G003-TYPE-003",
+          "Cell",
+          "SYN-CELL-001"
+        ]
+      ],
+      "weight": 84.0
+    },
+    {
+      "endpoints": [
+        [
+          "SYN-G001-TYPE-004",
+          "Cell",
+          "SYN-CELL-001"
+        ],
+        [
+          "SYN-G003-TYPE-004",
+          "Cell",
+          "SYN-CELL-001"
+        ]
+      ],
+      "weight": 92.2
+    },
+    {
+      "endpoints": [
+        [
+          "SYN-G001-TYPE-004",
+          "Cell",
+          "SYN-CELL-001"
+        ],
+        [
+          "SYN-NOISE-001",
+          "Cell",
+          "SYN-CELL-001"
+        ]
+      ],
+      "weight": 9.0
+    },
+    {
+      "endpoints": [
+        [
+          "SYN-G001-TYPE-004",
+          "Cell",
+          "SYN-CELL-001"
+        ],
+        [
+          "SYN-NOISE-003",
+          "Cell",
+          "SYN-CELL-001"
+        ]
+      ],
+      "weight": 8.0
+    },
+    {
+      "endpoints": [
+        [
+          "SYN-G002-TYPE-001",
+          "Cell",
+          "SYN-CELL-002"
+        ],
+        [
+          "SYN-G002-TYPE-002",
+          "Cell",
+          "SYN-CELL-002"
+        ]
+      ],
+      "weight": 114.86666666666666
+    },
+    {
+      "endpoints": [
+        [
+          "SYN-G002-TYPE-001",
+          "Cell",
+          "SYN-CELL-002"
+        ],
+        [
+          "SYN-G002-TYPE-003",
+          "Cell",
+          "SYN-CELL-002"
+        ]
+      ],
+      "weight": 116.0
+    },
+    {
+      "endpoints": [
+        [
+          "SYN-G002-TYPE-001",
+          "Cell",
+          "SYN-CELL-002"
+        ],
+        [
+          "SYN-G002-TYPE-004",
+          "Cell",
+          "SYN-CELL-002"
+        ]
+      ],
+      "weight": 110.4
+    },
+    {
+      "endpoints": [
+        [
+          "SYN-G002-TYPE-001",
+          "Cell",
+          "SYN-CELL-002"
+        ],
+        [
+          "SYN-G003-TYPE-001",
+          "Cell",
+          "SYN-CELL-001"
+        ]
+      ],
+      "weight": 112.0
+    },
+    {
+      "endpoints": [
+        [
+          "SYN-G002-TYPE-001",
+          "Cell",
+          "SYN-CELL-002"
+        ],
+        [
+          "SYN-G003-TYPE-002",
+          "Cell",
+          "SYN-CELL-001"
+        ]
+      ],
+      "weight": 86.73333333333332
+    },
+    {
+      "endpoints": [
+        [
+          "SYN-G002-TYPE-001",
+          "Cell",
+          "SYN-CELL-002"
+        ],
+        [
+          "SYN-G003-TYPE-003",
+          "Cell",
+          "SYN-CELL-001"
+        ]
+      ],
+      "weight": 107.53333333333333
+    },
+    {
+      "endpoints": [
+        [
+          "SYN-G002-TYPE-001",
+          "Cell",
+          "SYN-CELL-002"
+        ],
+        [
+          "SYN-G003-TYPE-004",
+          "Cell",
+          "SYN-CELL-001"
+        ]
+      ],
+      "weight": 110.86666666666665
+    },
+    {
+      "endpoints": [
+        [
+          "SYN-G002-TYPE-001",
+          "Cell",
+          "SYN-CELL-002"
+        ],
+        [
+          "SYN-NOISE-003",
+          "Cell",
+          "SYN-CELL-001"
+        ]
+      ],
+      "weight": 1.333333333333334
+    },
+    {
+      "endpoints": [
+        [
+          "SYN-G002-TYPE-001",
+          "Cell",
+          "SYN-CELL-002"
+        ],
+        [
+          "SYN-NOISE-003",
+          "Cell",
+          "SYN-CELL-002"
+        ]
+      ],
+      "weight": 0.666666666666667
+    },
+    {
+      "endpoints": [
+        [
+          "SYN-G002-TYPE-002",
+          "Cell",
+          "SYN-CELL-002"
+        ],
+        [
+          "SYN-G002-TYPE-003",
+          "Cell",
+          "SYN-CELL-002"
+        ]
+      ],
+      "weight": 116.40000000000003
+    },
+    {
+      "endpoints": [
+        [
+          "SYN-G002-TYPE-002",
+          "Cell",
+          "SYN-CELL-002"
+        ],
+        [
+          "SYN-G002-TYPE-004",
+          "Cell",
+          "SYN-CELL-002"
+        ]
+      ],
+      "weight": 125.66666666666666
+    },
+    {
+      "endpoints": [
+        [
+          "SYN-G002-TYPE-002",
+          "Cell",
+          "SYN-CELL-002"
+        ],
+        [
+          "SYN-G003-TYPE-001",
+          "Cell",
+          "SYN-CELL-001"
+        ]
+      ],
+      "weight": 105.26666666666668
+    },
+    {
+      "endpoints": [
+        [
+          "SYN-G002-TYPE-002",
+          "Cell",
+          "SYN-CELL-002"
+        ],
+        [
+          "SYN-G003-TYPE-002",
+          "Cell",
+          "SYN-CELL-001"
+        ]
+      ],
+      "weight": 117.20000000000002
+    },
+    {
+      "endpoints": [
+        [
+          "SYN-G002-TYPE-002",
+          "Cell",
+          "SYN-CELL-002"
+        ],
+        [
+          "SYN-G003-TYPE-003",
+          "Cell",
+          "SYN-CELL-001"
+        ]
+      ],
+      "weight": 110.0
+    },
+    {
+      "endpoints": [
+        [
+          "SYN-G002-TYPE-002",
+          "Cell",
+          "SYN-CELL-002"
+        ],
+        [
+          "SYN-G003-TYPE-004",
+          "Cell",
+          "SYN-CELL-001"
+        ]
+      ],
+      "weight": 121.26666666666668
+    },
+    {
+      "endpoints": [
+        [
+          "SYN-G002-TYPE-003",
+          "Cell",
+          "SYN-CELL-002"
+        ],
+        [
+          "SYN-G002-TYPE-004",
+          "Cell",
+          "SYN-CELL-002"
+        ]
+      ],
+      "weight": 141.6
+    },
+    {
+      "endpoints": [
+        [
+          "SYN-G002-TYPE-003",
+          "Cell",
+          "SYN-CELL-002"
+        ],
+        [
+          "SYN-G003-TYPE-001",
+          "Cell",
+          "SYN-CELL-001"
+        ]
+      ],
+      "weight": 107.80000000000001
+    },
+    {
+      "endpoints": [
+        [
+          "SYN-G002-TYPE-003",
+          "Cell",
+          "SYN-CELL-002"
+        ],
+        [
+          "SYN-G003-TYPE-002",
+          "Cell",
+          "SYN-CELL-001"
+        ]
+      ],
+      "weight": 118.53333333333333
+    },
+    {
+      "endpoints": [
+        [
+          "SYN-G002-TYPE-003",
+          "Cell",
+          "SYN-CELL-002"
+        ],
+        [
+          "SYN-G003-TYPE-003",
+          "Cell",
+          "SYN-CELL-001"
+        ]
+      ],
+      "weight": 114.0
+    },
+    {
+      "endpoints": [
+        [
+          "SYN-G002-TYPE-003",
+          "Cell",
+          "SYN-CELL-002"
+        ],
+        [
+          "SYN-G003-TYPE-004",
+          "Cell",
+          "SYN-CELL-001"
+        ]
+      ],
+      "weight": 131.46666666666664
+    },
+    {
+      "endpoints": [
+        [
+          "SYN-G002-TYPE-003",
+          "Cell",
+          "SYN-CELL-002"
+        ],
+        [
+          "SYN-NOISE-001",
+          "Cell",
+          "SYN-CELL-001"
+        ]
+      ],
+      "weight": 10.0
+    },
+    {
+      "endpoints": [
+        [
+          "SYN-G002-TYPE-003",
+          "Cell",
+          "SYN-CELL-002"
+        ],
+        [
+          "SYN-NOISE-003",
+          "Cell",
+          "SYN-CELL-001"
+        ]
+      ],
+      "weight": 1.5999999999999996
+    },
+    {
+      "endpoints": [
+        [
+          "SYN-G002-TYPE-004",
+          "Cell",
+          "SYN-CELL-002"
+        ],
+        [
+          "SYN-G003-TYPE-001",
+          "Cell",
+          "SYN-CELL-001"
+        ]
+      ],
+      "weight": 112.40000000000003
+    },
+    {
+      "endpoints": [
+        [
+          "SYN-G002-TYPE-004",
+          "Cell",
+          "SYN-CELL-002"
+        ],
+        [
+          "SYN-G003-TYPE-002",
+          "Cell",
+          "SYN-CELL-001"
+        ]
+      ],
+      "weight": 131.6
+    },
+    {
+      "endpoints": [
+        [
+          "SYN-G002-TYPE-004",
+          "Cell",
+          "SYN-CELL-002"
+        ],
+        [
+          "SYN-G003-TYPE-003",
+          "Cell",
+          "SYN-CELL-001"
+        ]
+      ],
+      "weight": 94.6
+    },
+    {
+      "endpoints": [
+        [
+          "SYN-G002-TYPE-004",
+          "Cell",
+          "SYN-CELL-002"
+        ],
+        [
+          "SYN-G003-TYPE-004",
+          "Cell",
+          "SYN-CELL-001"
+        ]
+      ],
+      "weight": 132.0
+    },
+    {
+      "endpoints": [
+        [
+          "SYN-G002-TYPE-004",
+          "Cell",
+          "SYN-CELL-002"
+        ],
+        [
+          "SYN-NOISE-001",
+          "Cell",
+          "SYN-CELL-001"
+        ]
+      ],
+      "weight": 10.0
+    },
+    {
+      "endpoints": [
+        [
+          "SYN-G003-TYPE-001",
+          "Cell",
+          "SYN-CELL-001"
+        ],
+        [
+          "SYN-G003-TYPE-002",
+          "Cell",
+          "SYN-CELL-001"
+        ]
+      ],
+      "weight": 87.33333333333334
+    },
+    {
+      "endpoints": [
+        [
+          "SYN-G003-TYPE-001",
+          "Cell",
+          "SYN-CELL-001"
+        ],
+        [
+          "SYN-G003-TYPE-003",
+          "Cell",
+          "SYN-CELL-001"
+        ]
+      ],
+      "weight": 85.19999999999999
+    },
+    {
+      "endpoints": [
+        [
+          "SYN-G003-TYPE-001",
+          "Cell",
+          "SYN-CELL-001"
+        ],
+        [
+          "SYN-G003-TYPE-004",
+          "Cell",
+          "SYN-CELL-001"
+        ]
+      ],
+      "weight": 97.3333333333333
+    },
+    {
+      "endpoints": [
+        [
+          "SYN-G003-TYPE-002",
+          "Cell",
+          "SYN-CELL-001"
+        ],
+        [
+          "SYN-G003-TYPE-003",
+          "Cell",
+          "SYN-CELL-001"
+        ]
+      ],
+      "weight": 84.0
+    },
+    {
+      "endpoints": [
+        [
+          "SYN-G003-TYPE-002",
+          "Cell",
+          "SYN-CELL-001"
+        ],
+        [
+          "SYN-G003-TYPE-004",
+          "Cell",
+          "SYN-CELL-001"
+        ]
+      ],
+      "weight": 124.0
+    },
+    {
+      "endpoints": [
+        [
+          "SYN-G003-TYPE-002",
+          "Cell",
+          "SYN-CELL-001"
+        ],
+        [
+          "SYN-NOISE-001",
+          "Cell",
+          "SYN-CELL-001"
+        ]
+      ],
+      "weight": 9.666666666666666
+    },
+    {
+      "endpoints": [
+        [
+          "SYN-G003-TYPE-003",
+          "Cell",
+          "SYN-CELL-001"
+        ],
+        [
+          "SYN-G003-TYPE-004",
+          "Cell",
+          "SYN-CELL-001"
+        ]
+      ],
+      "weight": 116.0
+    },
+    {
+      "endpoints": [
+        [
+          "SYN-G003-TYPE-003",
+          "Cell",
+          "SYN-CELL-001"
+        ],
+        [
+          "SYN-NOISE-003",
+          "Cell",
+          "SYN-CELL-001"
+        ]
+      ],
+      "weight": 8.0
+    },
+    {
+      "endpoints": [
+        [
+          "SYN-G003-TYPE-004",
+          "Cell",
+          "SYN-CELL-001"
+        ],
+        [
+          "SYN-NOISE-001",
+          "Cell",
+          "SYN-CELL-001"
+        ]
+      ],
+      "weight": 9.0
+    },
+    {
+      "endpoints": [
+        [
+          "SYN-NOISE-001",
+          "Cell",
+          "SYN-CELL-001"
+        ],
+        [
+          "SYN-NOISE-003",
+          "Cell",
+          "SYN-CELL-002"
+        ]
+      ],
+      "weight": 4.2666666666666675
+    },
+    {
+      "endpoints": [
+        [
+          "SYN-NOISE-002",
+          "Cell",
+          "SYN-CELL-002"
+        ],
+        [
+          "SYN-NOISE-003",
+          "Cell",
+          "SYN-CELL-001"
+        ]
+      ],
+      "weight": 15.200000000000003
+    }
+  ],
+  "empty_interval_count": 158,
+  "filtered_rows": 212,
+  "graph_density": 0.7083333333333334,
+  "graph_edges": 85,
+  "graph_nodes": 16,
+  "group_sizes": [
+    2,
+    2,
+    12
+  ],
+  "groups": [
+    [
+      [
+        "SYN-G001-TYPE-001",
+        "Cell",
+        "SYN-CELL-001"
+      ],
+      [
+        "SYN-G001-TYPE-002",
+        "Cell",
+        "SYN-CELL-001"
+      ],
+      [
+        "SYN-G001-TYPE-003",
+        "Cell",
+        "SYN-CELL-001"
+      ],
+      [
+        "SYN-G001-TYPE-004",
+        "Cell",
+        "SYN-CELL-001"
+      ],
+      [
+        "SYN-G002-TYPE-001",
+        "Cell",
+        "SYN-CELL-002"
+      ],
+      [
+        "SYN-G002-TYPE-002",
+        "Cell",
+        "SYN-CELL-002"
+      ],
+      [
+        "SYN-G002-TYPE-003",
+        "Cell",
+        "SYN-CELL-002"
+      ],
+      [
+        "SYN-G002-TYPE-004",
+        "Cell",
+        "SYN-CELL-002"
+      ],
+      [
+        "SYN-G003-TYPE-001",
+        "Cell",
+        "SYN-CELL-001"
+      ],
+      [
+        "SYN-G003-TYPE-002",
+        "Cell",
+        "SYN-CELL-001"
+      ],
+      [
+        "SYN-G003-TYPE-003",
+        "Cell",
+        "SYN-CELL-001"
+      ],
+      [
+        "SYN-G003-TYPE-004",
+        "Cell",
+        "SYN-CELL-001"
+      ]
+    ],
+    [
+      [
+        "SYN-NOISE-001",
+        "Cell",
+        "SYN-CELL-001"
+      ],
+      [
+        "SYN-NOISE-003",
+        "Cell",
+        "SYN-CELL-002"
+      ]
+    ],
+    [
+      [
+        "SYN-NOISE-002",
+        "Cell",
+        "SYN-CELL-002"
+      ],
+      [
+        "SYN-NOISE-003",
+        "Cell",
+        "SYN-CELL-001"
+      ]
+    ]
+  ],
+  "input_sha256": "254ea2127f4cf16ce0f665d66f5df532771932cb817b997ea2eb5c93d748888b",
+  "interval_count": 401,
+  "observation_span_seconds": 12023.0,
+  "prepared_rows": 212,
+  "quality": {
+    "adjusted_mutual_info": 0.5009262643214174,
+    "adjusted_rand_index": 0.2857142857142857,
+    "assigned_noise_identifiers": 4,
+    "assigned_planted_identifiers": 12,
+    "false_negative_pairs": 0,
+    "false_positive_pairs": 50,
+    "noise_identifiers": 6,
+    "observed_assignment_coverage": 0.8888888888888888,
+    "observed_identifiers": 18,
+    "pairwise_f1": 0.4186046511627907,
+    "pairwise_precision": 0.2647058823529412,
+    "pairwise_recall": 1.0,
+    "planned_identifiers": 12,
+    "planned_not_observed": 0,
+    "planted_assignment_coverage": 1.0,
+    "true_positive_pairs": 18,
+    "universe_identifiers": 18
+  },
+  "raw_rows": 212,
+  "report_count": 3,
+  "runtime_seconds": {
+    "discover": 1.0326572820013098,
+    "prepare": 0.02555291499811574,
+    "reports": 0.04588541300108773,
+    "total": 1.1040956100005133
+  },
+  "scenario": {
+    "exact_boundaries": true,
+    "groups": 3,
+    "incidents": 20,
+    "jitter_seconds": 45,
+    "max_duration_seconds": 180,
+    "min_duration_seconds": 90,
+    "missing_clear_probability": 0.1,
+    "missing_probability": 0.2,
+    "noise_alarms": 30,
+    "noise_types": 3,
+    "objects": 2,
+    "overlap": true,
+    "seed": 43,
+    "spacing_seconds": 600,
+    "types_per_group": 4
+  },
+  "truth_sha256": "2802586118b62859e66aedfd9266859228c3e1ffa8bdf91a91eb8495a6d592c5",
+  "unassigned_identifiers": 2,
+  "unassigned_members": [
+    [
+      "SYN-NOISE-001",
+      "Cell",
+      "SYN-CELL-002"
+    ],
+    [
+      "SYN-NOISE-002",
+      "Cell",
+      "SYN-CELL-001"
+    ]
+  ],
+  "unique_identifiers": 18
+}

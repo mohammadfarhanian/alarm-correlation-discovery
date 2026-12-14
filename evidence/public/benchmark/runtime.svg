@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="316">
+<rect width="760" height="316" fill="white"/>
+<g font-family="sans-serif" fill="#172033"><text x="20" y="30" font-size="20" font-weight="bold">Median pipeline runtime</text>
+<text x="20" y="53" font-size="12">Synthetic workloads; record and interval counts increase together.</text>
+<text x="20" y="85" font-size="13">96 records / 192 intervals</text>
+<rect x="20" y="94" width="5.68" height="22" rx="3" fill="#2563eb"/>
+<text x="35.68" y="110" font-size="13">0.185 s</text>
+<text x="20" y="157" font-size="13">996 records / 1,992 intervals</text>
+<rect x="20" y="166" width="50.02" height="22" rx="3" fill="#2563eb"/>
+<text x="80.02" y="182" font-size="13">1.632 s</text>
+<text x="20" y="229" font-size="13">9,996 records / 19,992 intervals</text>
+<rect x="20" y="238" width="490.00" height="22" rx="3" fill="#2563eb"/>
+<text x="520.00" y="254" font-size="13">15.985 s</text>
+</g></svg>

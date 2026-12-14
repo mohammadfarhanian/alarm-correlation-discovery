@@ -1,0 +1,713 @@
+{
+  "source_commit": "b2196b49cc1fdccadbac37c1fc2fddf37f8a457f",
+  "config_sha256": "49d3b27b7e5af6ecd089dafd9eaedfc0bea758acbe7e364523ad5e6e5cba796f",
+  "sample_sha256": "ee020860872edf73cba6a775d62791d95aaf1dac2f278ef4765d8b05a9f6816d",
+  "config": {
+    "identifiers": [
+      "Alert Name",
+      "Root Object Class",
+      "Root Object Name"
+    ],
+    "filters": {
+      "Root Object Class": {
+        "in": [
+          "Cell"
+        ]
+      }
+    },
+    "interval_frequency": "30s",
+    "minimum_support": 0.005,
+    "preprocessing": {
+      "lookback_days": 10,
+      "minimum_duration_seconds": 5,
+      "maximum_duration_minutes": 30,
+      "minimum_identifier_occurrences": 2
+    },
+    "community_detection": {
+      "resolution_min": 0.1,
+      "resolution_max": 2.0,
+      "resolution_step": 0.1,
+      "modularity_threshold": 0.3,
+      "random_seed": 42
+    },
+    "spectral_clustering": {
+      "maximum_components": 8,
+      "maximum_clusters": 15,
+      "random_seed": 42
+    },
+    "output_columns": [
+      "Alert Name",
+      "Root Object Class",
+      "Root Object Name",
+      "Amo Class",
+      "Amo Name"
+    ]
+  },
+  "raw_rows": 72,
+  "filtered_rows": 72,
+  "prepared_rows": 72,
+  "unique_identifiers": 6,
+  "interval_count": 9733,
+  "empty_interval_count": 9421,
+  "all_support": [
+    {
+      "identifier": [
+        "BACKHAUL_LINK_DOWN",
+        "Cell",
+        "CELL-NORTH-01"
+      ],
+      "support": 0.016027946162539813
+    },
+    {
+      "identifier": [
+        "CABINET_TEMPERATURE_HIGH",
+        "Cell",
+        "CELL-SOUTH-02"
+      ],
+      "support": 0.009863351484639885
+    },
+    {
+      "identifier": [
+        "COOLING_FAN_FAILURE",
+        "Cell",
+        "CELL-SOUTH-02"
+      ],
+      "support": 0.013562108291379842
+    },
+    {
+      "identifier": [
+        "POWER_SUPPLY_LOSS",
+        "Cell",
+        "CELL-NORTH-01"
+      ],
+      "support": 0.009863351484639885
+    },
+    {
+      "identifier": [
+        "RECTIFIER_WARNING",
+        "Cell",
+        "CELL-SOUTH-02"
+      ],
+      "support": 0.016027946162539813
+    },
+    {
+      "identifier": [
+        "SITE_UNREACHABLE",
+        "Cell",
+        "CELL-NORTH-01"
+      ],
+      "support": 0.013562108291379842
+    }
+  ],
+  "graph_node_count": 6,
+  "graph_edge_count": 6,
+  "connected_components": [
+    [
+      [
+        "BACKHAUL_LINK_DOWN",
+        "Cell",
+        "CELL-NORTH-01"
+      ],
+      [
+        "POWER_SUPPLY_LOSS",
+        "Cell",
+        "CELL-NORTH-01"
+      ],
+      [
+        "SITE_UNREACHABLE",
+        "Cell",
+        "CELL-NORTH-01"
+      ]
+    ],
+    [
+      [
+        "CABINET_TEMPERATURE_HIGH",
+        "Cell",
+        "CELL-SOUTH-02"
+      ],
+      [
+        "COOLING_FAN_FAILURE",
+        "Cell",
+        "CELL-SOUTH-02"
+      ],
+      [
+        "RECTIFIER_WARNING",
+        "Cell",
+        "CELL-SOUTH-02"
+      ]
+    ]
+  ],
+  "nodes": [
+    {
+      "identifier": [
+        "BACKHAUL_LINK_DOWN",
+        "Cell",
+        "CELL-NORTH-01"
+      ],
+      "support": 0.016027946162539813
+    },
+    {
+      "identifier": [
+        "CABINET_TEMPERATURE_HIGH",
+        "Cell",
+        "CELL-SOUTH-02"
+      ],
+      "support": 0.009863351484639885
+    },
+    {
+      "identifier": [
+        "COOLING_FAN_FAILURE",
+        "Cell",
+        "CELL-SOUTH-02"
+      ],
+      "support": 0.013562108291379842
+    },
+    {
+      "identifier": [
+        "POWER_SUPPLY_LOSS",
+        "Cell",
+        "CELL-NORTH-01"
+      ],
+      "support": 0.009863351484639885
+    },
+    {
+      "identifier": [
+        "RECTIFIER_WARNING",
+        "Cell",
+        "CELL-SOUTH-02"
+      ],
+      "support": 0.016027946162539813
+    },
+    {
+      "identifier": [
+        "SITE_UNREACHABLE",
+        "Cell",
+        "CELL-NORTH-01"
+      ],
+      "support": 0.013562108291379842
+    }
+  ],
+  "edges": [
+    {
+      "endpoints": [
+        [
+          "BACKHAUL_LINK_DOWN",
+          "Cell",
+          "CELL-NORTH-01"
+        ],
+        [
+          "POWER_SUPPLY_LOSS",
+          "Cell",
+          "CELL-NORTH-01"
+        ]
+      ],
+      "weight": 192.0
+    },
+    {
+      "endpoints": [
+        [
+          "BACKHAUL_LINK_DOWN",
+          "Cell",
+          "CELL-NORTH-01"
+        ],
+        [
+          "SITE_UNREACHABLE",
+          "Cell",
+          "CELL-NORTH-01"
+        ]
+      ],
+      "weight": 264.0
+    },
+    {
+      "endpoints": [
+        [
+          "CABINET_TEMPERATURE_HIGH",
+          "Cell",
+          "CELL-SOUTH-02"
+        ],
+        [
+          "COOLING_FAN_FAILURE",
+          "Cell",
+          "CELL-SOUTH-02"
+        ]
+      ],
+      "weight": 192.0
+    },
+    {
+      "endpoints": [
+        [
+          "CABINET_TEMPERATURE_HIGH",
+          "Cell",
+          "CELL-SOUTH-02"
+        ],
+        [
+          "RECTIFIER_WARNING",
+          "Cell",
+          "CELL-SOUTH-02"
+        ]
+      ],
+      "weight": 192.0
+    },
+    {
+      "endpoints": [
+        [
+          "COOLING_FAN_FAILURE",
+          "Cell",
+          "CELL-SOUTH-02"
+        ],
+        [
+          "RECTIFIER_WARNING",
+          "Cell",
+          "CELL-SOUTH-02"
+        ]
+      ],
+      "weight": 264.0
+    },
+    {
+      "endpoints": [
+        [
+          "POWER_SUPPLY_LOSS",
+          "Cell",
+          "CELL-NORTH-01"
+        ],
+        [
+          "SITE_UNREACHABLE",
+          "Cell",
+          "CELL-NORTH-01"
+        ]
+      ],
+      "weight": 192.0
+    }
+  ],
+  "groups": [
+    {
+      "members": [
+        [
+          "BACKHAUL_LINK_DOWN",
+          "Cell",
+          "CELL-NORTH-01"
+        ],
+        [
+          "POWER_SUPPLY_LOSS",
+          "Cell",
+          "CELL-NORTH-01"
+        ],
+        [
+          "SITE_UNREACHABLE",
+          "Cell",
+          "CELL-NORTH-01"
+        ]
+      ],
+      "sheets": {
+        "alarms": [
+          [
+            "Alert Name",
+            "Root Object Class",
+            "Root Object Name",
+            "Amo Class",
+            "Amo Name",
+            "Occurrences"
+          ],
+          [
+            "POWER_SUPPLY_LOSS",
+            "Cell",
+            "CELL-NORTH-01",
+            "Power",
+            "Power Unit",
+            12
+          ],
+          [
+            "SITE_UNREACHABLE",
+            "Cell",
+            "CELL-NORTH-01",
+            "Connectivity",
+            "Radio Site",
+            12
+          ],
+          [
+            "BACKHAUL_LINK_DOWN",
+            "Cell",
+            "CELL-NORTH-01",
+            "Transport",
+            "Backhaul Port",
+            12
+          ]
+        ],
+        "events": [
+          [
+            "Start",
+            "End",
+            "Pattern Coverage (%)"
+          ],
+          [
+            "2025-07-01 08:00:00",
+            "2025-07-01 08:00:24",
+            100
+          ],
+          [
+            "2025-07-01 10:00:00",
+            "2025-07-01 10:00:24",
+            100
+          ],
+          [
+            "2025-07-01 12:00:00",
+            "2025-07-01 12:00:24",
+            100
+          ],
+          [
+            "2025-07-02 08:00:00",
+            "2025-07-02 08:00:24",
+            100
+          ],
+          [
+            "2025-07-02 10:00:00",
+            "2025-07-02 10:00:24",
+            100
+          ],
+          [
+            "2025-07-02 12:00:00",
+            "2025-07-02 12:00:24",
+            100
+          ],
+          [
+            "2025-07-03 08:00:00",
+            "2025-07-03 08:00:24",
+            100
+          ],
+          [
+            "2025-07-03 10:00:00",
+            "2025-07-03 10:00:24",
+            100
+          ],
+          [
+            "2025-07-03 12:00:00",
+            "2025-07-03 12:00:24",
+            100
+          ],
+          [
+            "2025-07-04 08:00:00",
+            "2025-07-04 08:00:24",
+            100
+          ],
+          [
+            "2025-07-04 10:00:00",
+            "2025-07-04 10:00:24",
+            100
+          ],
+          [
+            "2025-07-04 12:00:00",
+            "2025-07-04 12:00:24",
+            100
+          ]
+        ],
+        "config": [
+          [
+            "Section",
+            "Key",
+            "Value"
+          ],
+          [
+            "identifiers",
+            null,
+            "Alert Name;Root Object Class;Root Object Name"
+          ],
+          [
+            "filters",
+            "Root Object Class__in",
+            "Cell"
+          ],
+          [
+            "interval_frequency",
+            null,
+            "30s"
+          ],
+          [
+            "minimum_support",
+            null,
+            0.005
+          ],
+          [
+            "preprocessing",
+            "lookback_days",
+            10
+          ],
+          [
+            "preprocessing",
+            "minimum_duration_seconds",
+            5
+          ],
+          [
+            "preprocessing",
+            "maximum_duration_minutes",
+            30
+          ],
+          [
+            "preprocessing",
+            "minimum_identifier_occurrences",
+            2
+          ],
+          [
+            "community_detection",
+            "resolution_min",
+            0.1
+          ],
+          [
+            "community_detection",
+            "resolution_max",
+            2
+          ],
+          [
+            "community_detection",
+            "resolution_step",
+            0.1
+          ],
+          [
+            "community_detection",
+            "modularity_threshold",
+            0.3
+          ],
+          [
+            "community_detection",
+            "random_seed",
+            42
+          ],
+          [
+            "spectral_clustering",
+            "maximum_components",
+            8
+          ],
+          [
+            "spectral_clustering",
+            "maximum_clusters",
+            15
+          ],
+          [
+            "spectral_clustering",
+            "random_seed",
+            42
+          ],
+          [
+            "output_columns",
+            null,
+            "Alert Name;Root Object Class;Root Object Name;Amo Class;Amo Name"
+          ]
+        ]
+      }
+    },
+    {
+      "members": [
+        [
+          "CABINET_TEMPERATURE_HIGH",
+          "Cell",
+          "CELL-SOUTH-02"
+        ],
+        [
+          "COOLING_FAN_FAILURE",
+          "Cell",
+          "CELL-SOUTH-02"
+        ],
+        [
+          "RECTIFIER_WARNING",
+          "Cell",
+          "CELL-SOUTH-02"
+        ]
+      ],
+      "sheets": {
+        "alarms": [
+          [
+            "Alert Name",
+            "Root Object Class",
+            "Root Object Name",
+            "Amo Class",
+            "Amo Name",
+            "Occurrences"
+          ],
+          [
+            "CABINET_TEMPERATURE_HIGH",
+            "Cell",
+            "CELL-SOUTH-02",
+            "Environment",
+            "Cabinet Sensor",
+            12
+          ],
+          [
+            "COOLING_FAN_FAILURE",
+            "Cell",
+            "CELL-SOUTH-02",
+            "Environment",
+            "Cooling Unit",
+            12
+          ],
+          [
+            "RECTIFIER_WARNING",
+            "Cell",
+            "CELL-SOUTH-02",
+            "Power",
+            "Rectifier",
+            12
+          ]
+        ],
+        "events": [
+          [
+            "Start",
+            "End",
+            "Pattern Coverage (%)"
+          ],
+          [
+            "2025-07-01 13:00:00",
+            "2025-07-01 13:00:24",
+            100
+          ],
+          [
+            "2025-07-01 15:00:00",
+            "2025-07-01 15:00:24",
+            100
+          ],
+          [
+            "2025-07-01 17:00:00",
+            "2025-07-01 17:00:24",
+            100
+          ],
+          [
+            "2025-07-02 13:00:00",
+            "2025-07-02 13:00:24",
+            100
+          ],
+          [
+            "2025-07-02 15:00:00",
+            "2025-07-02 15:00:24",
+            100
+          ],
+          [
+            "2025-07-02 17:00:00",
+            "2025-07-02 17:00:24",
+            100
+          ],
+          [
+            "2025-07-03 13:00:00",
+            "2025-07-03 13:00:24",
+            100
+          ],
+          [
+            "2025-07-03 15:00:00",
+            "2025-07-03 15:00:24",
+            100
+          ],
+          [
+            "2025-07-03 17:00:00",
+            "2025-07-03 17:00:24",
+            100
+          ],
+          [
+            "2025-07-04 13:00:00",
+            "2025-07-04 13:00:24",
+            100
+          ],
+          [
+            "2025-07-04 15:00:00",
+            "2025-07-04 15:00:24",
+            100
+          ],
+          [
+            "2025-07-04 17:00:00",
+            "2025-07-04 17:00:24",
+            100
+          ]
+        ],
+        "config": [
+          [
+            "Section",
+            "Key",
+            "Value"
+          ],
+          [
+            "identifiers",
+            null,
+            "Alert Name;Root Object Class;Root Object Name"
+          ],
+          [
+            "filters",
+            "Root Object Class__in",
+            "Cell"
+          ],
+          [
+            "interval_frequency",
+            null,
+            "30s"
+          ],
+          [
+            "minimum_support",
+            null,
+            0.005
+          ],
+          [
+            "preprocessing",
+            "lookback_days",
+            10
+          ],
+          [
+            "preprocessing",
+            "minimum_duration_seconds",
+            5
+          ],
+          [
+            "preprocessing",
+            "maximum_duration_minutes",
+            30
+          ],
+          [
+            "preprocessing",
+            "minimum_identifier_occurrences",
+            2
+          ],
+          [
+            "community_detection",
+            "resolution_min",
+            0.1
+          ],
+          [
+            "community_detection",
+            "resolution_max",
+            2
+          ],
+          [
+            "community_detection",
+            "resolution_step",
+            0.1
+          ],
+          [
+            "community_detection",
+            "modularity_threshold",
+            0.3
+          ],
+          [
+            "community_detection",
+            "random_seed",
+            42
+          ],
+          [
+            "spectral_clustering",
+            "maximum_components",
+            8
+          ],
+          [
+            "spectral_clustering",
+            "maximum_clusters",
+            15
+          ],
+          [
+            "spectral_clustering",
+            "random_seed",
+            42
+          ],
+          [
+            "output_columns",
+            null,
+            "Alert Name;Root Object Class;Root Object Name;Amo Class;Amo Name"
+          ]
+        ]
+      }
+    }
+  ],
+  "unassigned_identifiers": []
+}

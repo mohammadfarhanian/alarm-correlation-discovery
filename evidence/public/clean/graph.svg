@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="658" viewBox="0 0 900 658">
+<rect width="900" height="658" fill="white"/>
+<g font-family="sans-serif" fill="#172033">
+<text x="24" y="32" font-size="21" font-weight="bold">Temporal association graph</text>
+<text x="24" y="55" font-size="13">Edge width: accumulated temporal weight. Node color: final discovered group.</text>
+<line x1="553.68" y1="124.62" x2="538.58" y2="85.00" stroke="#94a3b8" stroke-opacity="0.65" stroke-width="5.00"><title>Weight 116</title></line>
+<line x1="553.68" y1="124.62" x2="482.14" y2="113.20" stroke="#94a3b8" stroke-opacity="0.65" stroke-width="4.92"><title>Weight 114</title></line>
+<line x1="538.58" y1="85.00" x2="482.14" y2="113.20" stroke="#94a3b8" stroke-opacity="0.65" stroke-width="4.92"><title>Weight 114</title></line>
+<line x1="342.73" y1="448.36" x2="365.03" y2="410.23" stroke="#94a3b8" stroke-opacity="0.65" stroke-width="5.00"><title>Weight 116</title></line>
+<line x1="342.73" y1="448.36" x2="417.84" y2="438.58" stroke="#94a3b8" stroke-opacity="0.65" stroke-width="4.70"><title>Weight 108</title></line>
+<line x1="417.84" y1="438.58" x2="365.03" y2="410.23" stroke="#94a3b8" stroke-opacity="0.65" stroke-width="4.92"><title>Weight 114</title></line>
+<circle cx="553.68" cy="124.62" r="15" fill="#2563eb"><title>SYN-G001-TYPE-001 / Cell / SYN-CELL-001</title></circle>
+<text x="553.68" y="128.62" text-anchor="middle" fill="white" font-size="11">1</text>
+<text x="24" y="523" font-size="12" fill="#2563eb">1. SYN-G001-TYPE-001 / Cell / SYN-CELL-001 — group 1</text>
+<circle cx="538.58" cy="85.00" r="15" fill="#2563eb"><title>SYN-G001-TYPE-002 / Cell / SYN-CELL-001</title></circle>
+<text x="538.58" y="89.00" text-anchor="middle" fill="white" font-size="11">2</text>
+<text x="24" y="546" font-size="12" fill="#2563eb">2. SYN-G001-TYPE-002 / Cell / SYN-CELL-001 — group 1</text>
+<circle cx="482.14" cy="113.20" r="15" fill="#2563eb"><title>SYN-G001-TYPE-003 / Cell / SYN-CELL-001</title></circle>
+<text x="482.14" y="117.20" text-anchor="middle" fill="white" font-size="11">3</text>
+<text x="24" y="569" font-size="12" fill="#2563eb">3. SYN-G001-TYPE-003 / Cell / SYN-CELL-001 — group 1</text>
+<circle cx="342.73" cy="448.36" r="15" fill="#0f766e"><title>SYN-G002-TYPE-001 / Cell / SYN-CELL-002</title></circle>
+<text x="342.73" y="452.36" text-anchor="middle" fill="white" font-size="11">4</text>
+<text x="24" y="592" font-size="12" fill="#0f766e">4. SYN-G002-TYPE-001 / Cell / SYN-CELL-002 — group 2</text>
+<circle cx="417.84" cy="438.58" r="15" fill="#0f766e"><title>SYN-G002-TYPE-002 / Cell / SYN-CELL-002</title></circle>
+<text x="417.84" y="442.58" text-anchor="middle" fill="white" font-size="11">5</text>
+<text x="24" y="615" font-size="12" fill="#0f766e">5. SYN-G002-TYPE-002 / Cell / SYN-CELL-002 — group 2</text>
+<circle cx="365.03" cy="410.23" r="15" fill="#0f766e"><title>SYN-G002-TYPE-003 / Cell / SYN-CELL-002</title></circle>
+<text x="365.03" y="414.23" text-anchor="middle" fill="white" font-size="11">6</text>
+<text x="24" y="638" font-size="12" fill="#0f766e">6. SYN-G002-TYPE-003 / Cell / SYN-CELL-002 — group 2</text>
+</g></svg>

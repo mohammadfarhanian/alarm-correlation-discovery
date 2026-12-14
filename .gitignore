@@ -23,3 +23,6 @@ data/raw/*
 *.xlsx
 *.xls
 *.parquet
+
+# Raw local baseline captures; publish only reviewed fixtures and evidence.
+/evidence/legacy_baseline_*/
